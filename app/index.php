@@ -15,14 +15,14 @@
         <h1>Crown Cup - Where champions are crowned!</h1>
         <h2>Information</h2>
         <div class="matches">
-            <a class="matches--match" href="#" target="_blank">
+            <a class="matches--match" href="https://drive.google.com/file/d/1ETmwxZwdGJWq2SLMWMf0C-U6aRc1MahV/view" target="_blank">
                 <h3>Rulebook</h3>
-                <p>Royal Rumble rules (pdf) - Coming soon!</p>
+                <p>Royal Rumble rules (pdf)</p>
             </a>
             <?php // /signup/index.php ?>
             <a class="matches--match" href="#">
                 <h3>Royal Rumble signup</h3>
-                <p>Signup is closed!</p>
+                <p>Signup opens on the 30th of November!</p>
             </a>
             <a href="/maplist.php" class="matches--match">
                 <h3>Map list</h3>
