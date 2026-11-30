@@ -20,9 +20,9 @@
                 <p>Royal Rumble rules (pdf)</p>
             </a>
             <?php // /signup/index.php ?>
-            <a class="matches--match" href="#">
+            <a class="matches--match" href="/signup/index.php">
                 <h3>Royal Rumble signup</h3>
-                <p>Signup opens on the 30th of November!</p>
+                <p>Signup open!</p>
             </a>
             <a href="/maplist.php" class="matches--match">
                 <h3>Map list</h3>
